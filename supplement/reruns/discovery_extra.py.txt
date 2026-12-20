@@ -1,0 +1,2 @@
+packet walk check through order 8 139816 closed walks in 1368 nonempty classes
+cell sign upper bound per cell at beta=8 0.3653680930949576

@@ -1,0 +1,10 @@
+12-cycle [(0, 0), (1, 0), (1, 1), (0, 2), (-1, 2), (-2, 3), (-3, 3), (-3, 2), (-2, 1), (-2, 0), (-1, -1), (0, -1)]
+1 1 negative divided by empty word (one orientation) -0.0012218870564528704 error bound unnormalized 5.0550626065614734e-14
+1 2 negative divided by empty word (one orientation) -0.004160673912325821 error bound unnormalized 5.0550626065614734e-14
+1 3 negative divided by empty word (one orientation) -0.005554707832201673 error bound unnormalized 5.0550626065614734e-14
+2 1 negative divided by empty word (one orientation) -0.0015175919003386756 error bound unnormalized 5.0550626065614734e-14
+2 2 negative divided by empty word (one orientation) -0.004571766712574942 error bound unnormalized 5.0550626065614734e-14
+2 3 negative divided by empty word (one orientation) -0.005624437668321202 error bound unnormalized 5.0550626065614734e-14
+3 1 negative divided by empty word (one orientation) -0.001669771759568819 error bound unnormalized 5.0550626065614734e-14
+3 2 negative divided by empty word (one orientation) -0.004535170761293494 error bound unnormalized 5.0550626065614734e-14
+3 3 negative divided by empty word (one orientation) -0.005260339871783993 error bound unnormalized 5.0550626065614734e-14

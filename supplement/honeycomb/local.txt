@@ -1,0 +1,10 @@
+star 2 negative walks 0 min fixed port and root 0
+star 4 negative walks 0 min fixed port and root 0
+star 6 negative walks 12 min fixed port and root 0
+star 8 negative walks 96 min fixed port and root 0
+star 10 negative walks 540 min fixed port and root 0
+star 12 negative walks 2640 min fixed port and root 0
+face 2 negative walks 0 min nonempty signed 0
+face 4 negative walks 0 min nonempty signed 4
+face 6 negative walks 624 min nonempty signed 20
+face 8 negative walks 15360 min nonempty signed 84

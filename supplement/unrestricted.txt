@@ -1,0 +1,11 @@
+complex phases False axis strata 729 finite & limiting tests passed
+complex phases True axis strata 729 finite & limiting tests passed
+2000 random complex products failed balance as required
+disconnected positive control and connected negative control passed
+k 0.002 t 0.28315213705113207 trial / bond 0.4285305147756894 all axes / bond (0.42853051477555837+0j) residual 3.43855952168476e-08 converged True
+k 0.01 t 0.28243805156822566 trial / bond 0.4288534558176646 all axes / bond (0.4288534558176423+0j) residual 8.602860492108188e-07 converged True
+k 0.02 t 0.2815691848673224 trial / bond 0.4292500938257869 all axes / bond (0.4292500938257815+0j) residual 3.444306114500839e-06 converged True
+k 0.05 t 0.27911568681051196 trial / bond 0.4303946495927064 all axes / bond (0.4303946495927022+0j) residual 2.158340352001917e-05 converged True
+k 0.1 t 0.2755070191510556 trial / bond 0.43216018015812974 all axes / bond (0.432160180158129+0j) residual 8.667472526236043e-05 converged True
+k 0.2 t 0.2698981815382593 trial / bond 0.4352186558113759 all axes / bond (0.43521865581137564+0j) residual 0.0003489425983655047 converged True
+k 0.3 t 0.2661461719930445 trial / bond 0.4377390924042451 all axes / bond (0.4377390924042444+0j) residual 0.0007888770187501401 converged True

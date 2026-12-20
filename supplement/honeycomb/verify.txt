@@ -1,0 +1,6 @@
+1 0 max record error / unsigned 1.2687835770097752e-10 relative trace error 6.605826996519681e-14
+1 1 max record error / unsigned 5.763104767330134e-11 relative trace error 3.808064974464287e-14
+2 0 max record error / unsigned 1.7520228064888253e-09 relative trace error 2.6978419498391304e-14
+2 1 max record error / unsigned 2.2567269734536872e-10 relative trace error 8.881784197001252e-14
+3 0 max record error / unsigned 1.4302091368487818e-12 relative trace error 6.7390537594747e-14
+3 1 max record error / unsigned 1.6015300246166023e-12 relative trace error 7.682743330406083e-14

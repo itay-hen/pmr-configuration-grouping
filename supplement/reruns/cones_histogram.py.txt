@@ -1,0 +1,5 @@
+XXYYXY -4087 negative 12 of 20 histogram 13135336180
+all 90 visit-count pairs through order 24 passed for each eligible root level
+four-level path [-31, -31] -62
+three leaf star -6
+cycles 3 to 8 give -2

@@ -1,0 +1,17 @@
+triangle 3 -3
+triangle 1 + I -1 - I
+claw 3+0 -4
+claw 2+1 -40
+local cycle 4 1 -1
+local cycle 5 1 -1
+local cycle 6 1 -1
+mixed cycle 3 1 -1
+mixed cycle 4 1 -1
+mixed cycle 5 1 -1
+rank obstruction 2 N 3 length 12 trace sign -1
+rank obstruction 3 N 4 length 28 trace sign -1
+rank obstruction 4 N 5 length 44 trace sign -1
+rank obstruction 5 N 6 length 60 trace sign -1
+rank obstruction 6 N 7 length 76 trace sign -1
+rank obstruction 7 N 8 length 92 trace sign -1
+root split 1 {(0, 2): 2, (1, 2): -1}

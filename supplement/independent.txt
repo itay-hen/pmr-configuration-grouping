@@ -1,0 +1,17 @@
+L = 4. Applied to X_s. Changed sites ['a', 'c', 'e', 's'] intersections 5
+pairing, max-entry margin, absolute T operator norm -1.1803398874989 0.047213595499958 3.0017613738562
+per block upper bound 0.31440484237792
+per block upper bound 0.21124876974408
+arm 2 m 17 s*n^20 0.0249340679141
+arm 4 m 49 s*n^20 0.0795908770081
+arm 8 m 161 s*n^20 0.106242974268
+arm 16 m 577 s*n^20 0.116523718453
+arm 32 m 2177 s*n^20 0.120946206127
+arm 64 m 8449 s*n^20 0.123012479267
+rotation and leakage tests passed through 200
+central chain 2 order 12 trace -1
+central chain 3 order 28 trace -32
+central chain 4 order 44 trace -243
+central chain 5 order 60 trace -1024
+central chain 6 order 76 trace -3125
+central chain 7 order 92 trace -7776

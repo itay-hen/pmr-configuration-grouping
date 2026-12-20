@@ -1,0 +1,7 @@
+limit 8 {'status': 'positive', 'erase': [3], 'hidden': [3], 'dimW': 0, 'dimU': 0} {'walks': 88408, 'singletons': 40520, 'root': 17136, 'raw-negative': 23944, 'shuffle': 30752, 'classes': 20924, 'zero-classes': 3984}
+limit 6 {'status': 'positive', 'erase': [3, 5, 9], 'hidden': [1, 2, 4, 8], 'dimW': 0, 'dimU': 0} {'walks': 9424, 'singletons': 3024, 'shuffle': 6400, 'raw-negative': 3200, 'classes': 70}
+limit 6 {'status': 'positive', 'erase': [3, 5], 'hidden': [1, 2, 4], 'dimW': 1, 'dimU': 1} {'walks': 8744, 'singletons': 2344, 'shuffle': 6400, 'raw-negative': 3200, 'classes': 80}
+limit 8 {'status': 'positive', 'erase': [3, 6, 12], 'hidden': [1, 2, 4, 8], 'dimW': 0, 'dimU': 0} {'walks': 142544, 'singletons': 28688, 'shuffle': 113856, 'raw-negative': 56928, 'classes': 140}
+limit 6 {'status': 'positive', 'erase': [3, 6, 12, 17], 'hidden': [1, 2, 4, 8, 16], 'dimW': 0, 'dimU': 0} {'walks': 40832, 'singletons': 13184, 'shuffle': 27648, 'raw-negative': 13824, 'classes': 112}
+random classification {'cross': 340, 'positive': 787, 'outside': 58, 'negative': 15}
+size 120 qubits 160 terms positive translations 40

@@ -1,0 +1,6 @@
+beta 8 leaf counts by depth [0, 3, 4, 0, 0] optimum bounds / 10^12 970860335127 970860335128
+beta=8 J=.02 uniform bound per cell 0.9844202718797669 100 units 0.20799593256175297 512 units 0.00032243397129742623
+beta 11/10 leaf counts by depth [0, 1, 11, 4, 0] optimum bounds / 10^12 999614134341 999614134342
+beta 2 leaf counts by depth [0, 3, 4, 0, 0] optimum bounds / 10^12 996391861607 996391861608
+beta 4 leaf counts by depth [0, 3, 4, 0, 0] optimum bounds / 10^12 986036978120 986036978121
+beta 16 leaf counts by depth [0, 2, 8, 0, 0] optimum bounds / 10^12 942565114130 942565114131

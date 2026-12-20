@@ -1,0 +1,2 @@
+ordered heterogeneous tests passed 3600
+literal Hadamard identity passed

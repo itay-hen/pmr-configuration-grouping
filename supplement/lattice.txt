@@ -1,0 +1,4 @@
+r_4 in [0.060448476890551, 0.060448476890551]; relative remainder bounds 3.4e-73, 2.1e-74
+exp(0.16)*0.0605 < 0.070997 < 0.076
+min d(w)-d(s) = 1 >= 2K_u = 2/25; product-unitary hypothesis holds at lambda=3
+all checks passed

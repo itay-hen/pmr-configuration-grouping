@@ -1,0 +1,8 @@
+positive example root 0 positive 30
+positive example root 1 positive 11
+positive example root 2 positive 11
+positive example root 3 positive 54
+positive example root 4 positive 45
+triangle phase -1 {'status': 'real', 'size': 3} {'status': 'obstruction', 'word': (0, 1, 2, 0), 'value': -1}
+triangle phase I {'status': 'obstruction', 'word': (0, 1, 2, 0), 'value': I} {'status': 'obstruction', 'word': (0, 1, 2, 0), 'value': I}
+nonsemialgebraic example {'status': 'inconclusive', 'size': 40}

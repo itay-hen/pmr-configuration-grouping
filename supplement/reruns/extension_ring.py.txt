@@ -1,0 +1,8 @@
+4 16 radial words, 10 direct checks, 13020 negative walks in checked fibers
+6 1020 radial words, 136 direct checks, 490904 negative walks in checked fibers
+8 7140 radial words, 483 direct checks, 1438928 negative walks in checked fibers
+10 19696 radial words, 493 direct checks, 473340 negative walks in checked fibers
+12 35890 radial words, 795 direct checks, 118608 negative walks in checked fibers
+14 53244 radial words, 1110 direct checks, 15542 negative walks in checked fibers
+16 70804 radial words, 1436 direct checks, 834 negative walks in checked fibers
+example [1, 2, 3, 4, 3, 2, 3, 2, 1] 70 2 (3, 5, 9, 17, 33, 65, 66, 130, 3) (3, 5, 9, 17, 9, 5, 9, 5, 3)

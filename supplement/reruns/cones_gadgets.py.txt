@@ -1,0 +1,6 @@
+four generator residues, all sixteen ordered products and test vector passed
+core words tested 1365 matching 11
+full negative walk [1, 0, 4, 5, 6, 0, 7, 8, 9, 0, 2, 3, 1] trace -1/1250
+full closed walks up to 8 9480
+core words tested 1365 matching 0
+full closed walks up to 8 9480

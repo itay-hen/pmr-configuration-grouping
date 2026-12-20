@@ -1,0 +1,2 @@
+identical dimensions, feature map, terminal support and all 64-bit proposal thresholds
+all 128 two-unit replicas agree byte for byte using the same seeds on this build

@@ -1,0 +1,4 @@
+Fixed design for new runs, chosen before collecting these batches
+Paper I. Add 16 full replicas (indices 8 through 23) for N=4 and 32 at all five couplings. Same protocol and lengths. Retain the old eight and report both the fresh and combined comparisons.
+Compass. Independent main table at n=2,4,16,32. 256 replicas per size, 200n burn-in, 6000 observations spaced by n updates. Seeds 72300000+1000*n+index. Original pilot and adaptive follow-ups remain separate.
+Fermions. beta=8, J=.02. Open n=2,8,32,512. Independent replicas 128,64,48,32 respectively. Burn 200n and collect 6000,4000,3000,1200 samples per replica, spaced by n single-site updates. Seeds 83100000+1000*n+index. Report jump count divided by beta per unit, time-averaged X_i X_{i+1} per bond and conditional acceptance. Compare n=2 with full Fock trace. The two larger systems are scaling tests. Use SE across replica means. No optional stopping. Development checks use disjoint seeds.

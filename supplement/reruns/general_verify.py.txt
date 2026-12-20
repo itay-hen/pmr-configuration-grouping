@@ -1,0 +1,11 @@
+heap test graph 0 walks 29520 classes 11472 largest scaled error 4.475452091311804e-16 min real 1.0
+K4 full cycle sum (3+0j) offending orientation real -0.4999999999999998
+heap test graph 1 walks 29520 classes 11472 largest scaled error 7.867482904645295e-15 min real -116.61577556458448
+rational reduction checks {'forward': 1555, 'negative': 747, 'guarded': 21066}
+Gram witness -1.1803398874989486
+n 2 interiors 17 scale*n^20 0.024934067914079063 scaled Schur error 2.220446049250313e-16
+n 3 interiors 31 scale*n^20 0.0593026095940891 scaled Schur error 2.220446049250313e-16
+n 4 interiors 49 scale*n^20 0.07959087700808355 scaled Schur error 1.1102230246251565e-16
+n 8 interiors 161 scale*n^20 0.10624297426766384 scaled Schur error 2.220446049250313e-16
+n 16 interiors 577 scale*n^20 0.11652371845540288 scaled Schur error 1.2212453270876722e-15
+n 32 interiors 2177 scale*n^20 0.12094620615336214 scaled Schur error 1.887379141862766e-15

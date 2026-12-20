@@ -1,0 +1,1 @@
+Three-site smoke test. Root (0, 0, 1) ordered jumps ((0, 2), (1, 1), (0, 1), (1, 0), (0, 0))

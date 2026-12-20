@@ -1,0 +1,4 @@
+1 vertices 1 graphs verified
+2 vertices 2 graphs verified
+3 vertices 8 graphs verified
+4 vertices 64 graphs verified

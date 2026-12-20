@@ -1,0 +1,26 @@
+Affine test on subregions, 160 slices. Residuals [two-bank, higher modes, affine, direct, mean] [3.79270223e-16 2.77642479e-16 1.26043628e-15 7.26432932e-16
+ 1.82156290e-16]
+Full-cone slices 1728 maximum affine residual 2.710399819191012e-15
+Post-gauge and extra-probe negative controls: quadratic coefficient 1
+Triple checks 480 largest actual/bound 0.022091128423758665 exact Gram residual 1.687538997430238e-14
+moment 12 denominators [direct, colored, all probes] 36 60 56
+moment 24 denominators [direct, colored, all probes] 28 44 40
+moment 42 denominators [direct, colored, all probes] 26 40 36
+moment 78 denominators [direct, colored, all probes] 25 38 34
+moment 246 denominators [direct, colored, all probes] 243/10 183/5 163/5
+arm length 1 interior states 7 scaled coupling 0.000600961538462
+arm length 2 interior states 17 scaled coupling 0.0249340679141
+arm length 3 interior states 31 scaled coupling 0.0593026095941
+arm length 4 interior states 49 scaled coupling 0.0795908770081
+arm length 8 interior states 161 scaled coupling 0.106242974268
+arm length 16 interior states 577 scaled coupling 0.116523718453
+arm length 32 interior states 2177 scaled coupling 0.120946206127
+arm length 64 interior states 8449 scaled coupling 0.123012479267
+blank-sector exponent in ell -0.033007499855768785
+t=.1 aligned Gram, min entry 0.20099685995621872 Horn pairing -1.1481238254763908
+CNOT incidences (realizable X and XX terms) 98415 maximum intersections 5
+rank-one sign tensor, norm24/L 1 1.0
+rank-one sign tensor, norm24/L 2 6.168843485477599
+rank-one sign tensor, norm24/L 4 18.74778989621673
+rank-one sign tensor, norm24/L 8 25.07258766396198
+rank-one sign tensor, norm24/L 16 26.798448425380474

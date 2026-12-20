@@ -1,0 +1,15 @@
+Original compass run and follow-ups, excluded from the new table
+Units & Spins & Sample $F$ & Reference $F$ & Sample $G$ & Reference $G$ & Acceptance\\
+\midrule
+2 & 10 & .44948(30) & .449345 & .05419(69) & .054024 & .858\\
+4 & 20 & .44961(27) & .449257 & .05346(38) & .054501 & .795\\
+16 & 80 & .44944(12) & .449192 & .05451(16) & .054695 & .751\\
+32 & 160 & .44899(11) & .449181 & .05455(13) & .054720 & .745\\
+\bottomrule
+\end{tabular}
+\end{center}
+Each row uses twelve independent replicas initialized from free paths. Each discards $200n$ updates and then records 6000 measurements separated by $n$ updates. Parentheses give one estimated standard error from the replica means. Acceptance is the mean fraction of proposals accepted per replica. The two smallest references use direct sector traces. The larger two use the bounded spatial truncation below. At two units a separate $1024$-dimensional spin calculation gives $0.4493445814$ and $0.0540242086$.
+
+At four units the original $G$ estimate was $2.75$ estimated errors low. This prompted 48 fresh replicas giving $0.448919(108)$ and $0.054615(182)$. Now $F$ was $3.13$ estimated errors low. A further 120 replicas gave $0.449159(92)$ and $0.054389(157)$. The pooled 180 gave $0.449125(71)$ and $0.054387(119)$. The additional batches were chosen after inspecting the preceding data. The pooled errors are descriptive. This test exercises the whole-site transition using a solvable block. It leaves the performance of general signed completion open.
+
+

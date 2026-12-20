@@ -1,0 +1,8 @@
+q 0 paths 15 charge words 11 exact zeros 0 mixed 0
+q 2 paths 48 charge words 28 exact zeros 0 mixed 0
+q 4 paths 392 charge words 164 exact zeros 0 mixed 8
+positive with cancellation [(0, 0, 0, 1, 1), (0, 0, 1, 0, 1), (0, 1, 0, 0, 1), (0, 0, 1, 0, 1), (0, 0, 0, 1, 1)] [140625, 342225, 4]
+q 6 paths 4248 charge words 1204 exact zeros 12 mixed 120
+positive with cancellation [(0, 0, 0, 1, 1), (0, 0, 1, 0, 1), (0, 0, 0, 1, 1), (0, 0, 1, 0, 1), (0, 1, 0, 0, 1), (0, 0, 1, 0, 1), (0, 0, 0, 1, 1)] [87890625, 213890625, 8]
+q 8 paths 50504 charge words 9572 exact zeros 240 mixed 1256
+positive with cancellation [(0, 0, 0, 1, 1), (0, 0, 1, 0, 1), (0, 0, 0, 1, 1), (0, 0, 1, 0, 1), (0, 0, 0, 1, 1), (0, 0, 1, 0, 1), (0, 1, 0, 0, 1), (0, 0, 1, 0, 1), (0, 0, 0, 1, 1)] [54931640625, 133681640625, 16]

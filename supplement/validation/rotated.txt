@@ -1,0 +1,3 @@
+states, signed matrices containing a negative entry, edges 369 192 936
+power identities checked 81549 order-root choices 1221 largest outdegree 4
+free mean q 22.3638092339035

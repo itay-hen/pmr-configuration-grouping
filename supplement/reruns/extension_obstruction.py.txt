@@ -1,0 +1,14 @@
+[(1, 0, 0), (2, 0, 0), (4, 1, 0), (8, 7, 0), (16, 6, 0), (11, 7, 1)] {'status': 'square cure', 'components': [63], 'residual': [43]}
+Hamiltonian H, first character is qubit 1
+-1 XIIII
+-1 IXIII
+-1 ZIXII
+-1 ZZZXI
+-1 IZZIX
+1 YYZXI
+(1, 1, 0, 1, 0, 1) 24 positive 16 negative 8 net 8
+(1, 1, 2, 1, 2, 1) 10080 positive 5024 negative 5056 net -32
+order 2 closed histograms 6 negative 0 min 1
+order 4 closed histograms 22 negative 0 min 1
+order 6 closed histograms 62 negative 0 min 1
+order 8 closed histograms 147 negative 1 min -32

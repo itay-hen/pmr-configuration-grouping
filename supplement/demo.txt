@@ -1,0 +1,6 @@
+d 15 cap 50 Z 45.756655631187684 rel. trace error 4.440892098500626e-16
+jumps oracle 1.6034556 sample 1.5620000 SE 0.0238365 z -1.739
+root zero oracle 0.4370769 sample 0.4322500 SE 0.0078338 z -0.616
+d 3 cap 43 Z 4.255464839570425 rel. trace error 0.0
+jumps oracle 1.1182475 sample 1.1217500 SE 0.0218998 z 0.160
+root zero oracle 0.6566774 sample 0.6635000 SE 0.0074720 z 0.913

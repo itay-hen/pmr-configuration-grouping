@@ -1,0 +1,5 @@
+transverse Ising {'status': 'positive', 'erase': [], 'hidden': [31], 'dimW': 0, 'dimU': 0}
+open compass {'status': 'positive', 'erase': [5, 10, 20], 'hidden': [1, 10, 4, 16], 'dimW': 0, 'dimU': 0}
+compass plus Z1 {'status': 'negative', 'reason': 'different signatures', 'word': (0, 1, 0, 1), 'root': 0}
+cluster chain {'status': 'positive', 'erase': [], 'hidden': [1, 2, 4, 8, 16], 'dimW': 0, 'dimU': 0}
+directed XZ ring {'status': 'outside', 'reason': 'unsupported prime quotient'}

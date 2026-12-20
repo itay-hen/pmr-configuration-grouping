@@ -1,0 +1,9 @@
+[2, 1, 1] modes 4 support edges 3
+[3, 1, 1, 1] modes 6 support edges 5
+[1, 1, 1, 1, 1] modes 5 support edges 4
+[1, 1, 2, 1, 1, 1] modes 7 support edges 6
+[1, 1, 3, 1, 1, 1, 1] modes 9 support edges 8
+[1, 1, 4, 1, 1, 1, 1, 1] modes 11 support edges 10
+[1, 1, 5, 1, 1, 1, 1, 1, 1] modes 13 support edges 12
+[1, 1, 6, 1, 1, 1, 1, 1, 1, 1] modes 15 support edges 14
+[1, 1, 7, 1, 1, 1, 1, 1, 1, 1, 1] modes 17 support edges 16

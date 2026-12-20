@@ -1,0 +1,18 @@
+spin words checked through order 6: 1093
+integer coefficient sums through order 10: 88573 words
+beta 0.5 Z 4449.5254608584755 bond quadratic coefficient relative error 4.440892098500626e-16
+beta 2.0 Z 5115171056048.779 bond quadratic coefficient relative error 9.992007221626409e-16
+scaled pair matrices checked 11700
+outside threshold 0.5 first failing order 5 minimum -0.042297945072604315
+outside threshold 1.1 first failing order 1 minimum -0.03535533905932742
+integer Fock vs skew determinant words checked 1023
+cycle closed formula verified, L= 4
+cycle closed formula verified, L= 8
+cycle closed formula verified, L= 12
+cycle closed formula verified, L= 16
+cycle closed formula verified, L= 32
+isolated star beta, ratio 0.1 0.9999999978320135
+isolated star beta, ratio 0.25 0.9999994605030992
+isolated star beta, ratio 0.5 0.9999681216676257
+isolated star beta, ratio 1 0.9987403385759465
+local word and cycle classes checked through order six 846

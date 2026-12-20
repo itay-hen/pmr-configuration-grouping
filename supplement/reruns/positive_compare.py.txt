@@ -1,0 +1,4 @@
+25 {'pass': 14, 'triangle': 11}
+50 {'pass': 23, 'triangle': 27}
+75 {'pass': 28, 'triangle': 46, 'cycle': 1}
+100 {'pass': 42, 'triangle': 55, 'cycle': 2, 'full rank between two continuing links': 1}

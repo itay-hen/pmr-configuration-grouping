@@ -1,0 +1,6 @@
+1 bits 210 interior states {'through': 28, 'stub': 2}
+2 bits 1020 interior states {'through': 56, 'stub': 4}
+3 bits 3720 interior states {'through': 112, 'stub': 8}
+4 bits 11760 interior states {'through': 224, 'stub': 16}
+5 bits 34080 interior states {'through': 448, 'stub': 32}
+6 bits 93120 interior states {'through': 896, 'stub': 64}

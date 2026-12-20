@@ -1,0 +1,18 @@
+six-wire support tests 363888 intersections exceeding L (support only) 237232
+uniform channel, minimum G, Horn pairing 1 0.19098300562505244 -1.1803398874989486
+uniform channel, minimum G, Horn pairing 1.12 0.4453830056250526 0.09166011250105299
+uniform channel, minimum G, Horn pairing 1.1441228056353687 0.5000000000000001 0.36474508437579045
+uniform channel, minimum G, Horn pairing 1.2 0.6309830056250524 1.0196601125010507
+analytic per-block upper bound 0.3145206411231179
+analytic per-block upper bound 0.21132657497849086
+32 complex block cases, max matrix infinity discrepancy 2.8099218954711846e-16
+pair primitives 96
+outside lemma G=2, epsilon=1, T=10 negative entries -23678852.9786236 -9805951.577663776
+four-hop charge weight at beta=1, splitting 0,2,6 0.04166666666666667 -0.002656718207321468 0.0017582431455170355
+ring 4 root, word and flux comparisons 30
+six-site ring (winding, sign): multiplicity {(0, 1): 40, (-1, -1): 2, (1, -1): 2}
+ring 6 root, word and flux comparisons 372
+ring 8 root, word and flux comparisons 1188
+ring 10 root, word and flux comparisons 2208
+compass order eight Counter({1: 1360, -1: 1160})
+flux triangle and spin-flip tunnel checks passed

@@ -1,0 +1,5 @@
+q 0 paths 15 charge words 11 exact zeros 0 mixed 0
+q 2 paths 40 charge words 28 exact zeros 0 mixed 0
+q 4 paths 240 charge words 164 exact zeros 0 mixed 0
+q 6 paths 1924 charge words 1198 exact zeros 6 mixed 6
+q 8 paths 17184 charge words 9452 exact zeros 120 mixed 120

@@ -1,0 +1,14 @@
+[2, 1, 1] 1 charge {'ok': True, 'rays': 17}
+[2, 1, 1] 1 fixed {'ok': True, 'rays': 18}
+[2, 1, 1] 2 charge {'ok': True, 'rays': 38}
+[2, 1, 1] 2 fixed {'ok': False, 'root': (1, 2), 'word': (-2, 1, 2, -1), 'value': -1}
+[1, 1, 2, 1, 1] 1 charge {'ok': True, 'rays': 37}
+[1, 1, 2, 1, 1] 1 fixed {'ok': True, 'rays': 37}
+[1, 1, 2, 1, 1] 2 charge {'ok': True, 'rays': 369}
+[1, 1, 2, 1, 1] 2 fixed {'ok': False, 'root': (3, 4), 'word': (-4, -3, 3, -2, 4, 3, 2, -3), 'value': -1}
+[1, 1, 2, 1, 1] 3 charge {'ok': False, 'root': (1, 1, 1, 0, 0), 'word': (-3, 2, 1, -4, -3, 2, 3, 4, -2, 3, -1, -2), 'value': -1}
+[1, 1, 2, 1, 1] 3 fixed {'ok': False, 'root': (0, 1, 2), 'word': (-3, 2, 1, -4, -3, 2, 3, 4, -2, 3, -3, -1, -2, 3), 'value': -1}
+[1, 1, 1, 1] 1 charge {'ok': True, 'rays': 16}
+[1, 1, 1, 1] 1 fixed {'ok': True, 'rays': 16}
+[1, 1, 1, 1] 2 charge {'ok': False, 'root': (1, 1, 0, 0), 'word': (-4, -1, -3, -2), 'value': -1}
+[1, 1, 1, 1] 2 fixed {'ok': False, 'root': (0, 1), 'word': (-4, -1, -3, -2), 'value': -1}

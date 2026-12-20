@@ -1,0 +1,8 @@
+beta 8 independent samples 50000
+mean pair oracle 0.00902945 estimate 0.00850138 SE 0.00061192 z -0.863
+jump count oracle 31.63689325 estimate 31.61378000 SE 0.02528333 z -0.914
+root pair oracle 0.00902945 estimate 0.00576000 SE 0.00298749 z -1.094
+beta 16 independent samples 50000
+mean pair oracle 0.00896437 estimate 0.00910499 SE 0.00043479 z 0.323
+jump count oracle 63.60851236 estimate 63.55376000 SE 0.03562082 z -1.537
+root pair oracle 0.00896437 estimate 0.01294000 SE 0.00298898 z 1.330

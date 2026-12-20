@@ -1,0 +1,1 @@
+728 split tree and rank patterns; 62692 ordered particle moves tested

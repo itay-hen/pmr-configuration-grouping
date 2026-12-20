@@ -1,0 +1,7 @@
+terms 5 order 6 class types {'square': 40800} squares 992 residual []
+terms 3 order 7 class types {'square': 828, 'word': 2448} squares 324 residual []
+terms 4 order 6 class types {'square': 4704, 'root': 1008} squares 2976 residual []
+terms 3 order 7 class types {'square': 828, 'word': 2448} squares 44 residual []
+terms 4 order 6 class types {'square': 4704, 'root': 1008} squares 152 residual []
+large cycle 1 components square cure
+terms 4 order 6 class types {'square': 4704, 'word': 4032} squares 2976 residual []

@@ -1,0 +1,2 @@
+h=-.2 and lambda=1, off-diagonal values [-2.35 -1.65 -1.   -0.5  -0.35 -0.3  -0.2  -0.1   0.  ]
+parameter choices 486 passing 60 all consistent

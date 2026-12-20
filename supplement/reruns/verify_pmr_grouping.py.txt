@@ -1,0 +1,5 @@
+Largest eigenvalue of entrywise absolute Q 1.617990581105591
+Maximum scaled absolute error over 200 histories 5.091129974207683e-14
+One-cell average sign at beta 1.0 0.9842670940921818
+One-cell average sign at beta 4.0 0.38946594032310694
+One-cell average sign at beta 8.0 0.037403130802006225
