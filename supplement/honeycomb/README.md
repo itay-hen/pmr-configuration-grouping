@@ -15,3 +15,5 @@ The data files are plain text. Work in an extracted copy because bash reproduce.
 
 To reproduce only the analysis, run python3 analyze.py run3*.txt and python3 analyze.py run2*.txt in the extracted directory. All paths in the scripts are relative to that directory.
 
+
+The directory `tori` holds the program, data and validation for the simulations on tori of up to 72 sites. See its `README.md`.
