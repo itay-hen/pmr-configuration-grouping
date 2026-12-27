@@ -56,6 +56,10 @@ double pair_int(const Path& a,const Path& z,const Field& f) {
    if(z.end[j]==t)j++;
  }
 }
+#ifdef PMR_V37
+#include "probe_pair.hpp"
+#endif
+#ifndef PMR_PROBE_TEST
 int main(int argc,char** argv){
  if(argc!=6)return 1;
  int N=stoi(argv[1]),M=8*N,step=stoi(argv[2]),rep=stoi(argv[3]),burn=stoi(argv[4]),runs=stoi(argv[5]);
@@ -92,6 +96,21 @@ int main(int argc,char** argv){
    for(int b=0;b<N;b++) delta+=(tmp[b]=pair_int(A[b],proposal,f[b*M+s]))-cache[b*M+s];
    if(log(u())<g*delta){az++;Z[s]=proposal;for(int b=0;b<N;b++)cache[b*M+s]=tmp[b];}
   }
+#ifdef PMR_V37
+  // One extra pair proposal per sweep. The original proposals and
+  // their acceptance counters keep their original meaning.
+  int i=uniform_int_distribution<int>(0,M-1)(gen);
+  int j=uniform_int_distribution<int>(0,M-2)(gen);
+  if(j>=i)++j;
+  auto action=[&](const Path& x,const Path& y){
+    double sum=0;
+    for(int b=0;b<N;++b) sum+=pair_int(A[b],x,f[b*M+i])+pair_int(A[b],y,f[b*M+j]);
+    return g*sum;
+  };
+  if(probe_pair(Z[i],Z[j],action)){
+    for(int b=0;b<N;++b)for(int s:{i,j})cache[b*M+s]=pair_int(A[b],Z[s],f[b*M+s]);
+  }
+#endif
   if(sweep>=0){
    double value=0;for(double y:cache)value+=y;
    if(sweep%200==0){
@@ -102,3 +121,4 @@ int main(int argc,char** argv){
   }
  }
 }
+#endif

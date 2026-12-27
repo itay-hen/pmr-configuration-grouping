@@ -117,3 +117,19 @@ The reference outputs share the stems of the scripts and have the extension `.tx
 ## License
 
 The code is released under the MIT License (see `LICENSE`).
+
+## Optional native v37 spin updates
+
+Set UPMR_GENERAL to the absolute path of [upmr-qmc/general at 6d869d9](https://github.com/itay-hen/upmr-qmc/tree/6d869d9e96a62937ef8e0679addfbe8b5e99cd71/general) from [upmr-qmc PR 1](https://github.com/itay-hen/upmr-qmc/pull/1). The default build is independent of this checkout. The [shared spin-½ API](https://github.com/itay-hen/upmr-qmc/blob/6d869d9e96a62937ef8e0679addfbe8b5e99cd71/general/SPIN_HALF.md) evaluates the physical PMR modulus at the requested β with packed XOR flips and parity masks. It supports local and subcycle moves, both re-rooting laws, reversal, exchange, relation refresh, worm and rotation, both block samplers, clusters, bridges, split/join, composite edits and Euler tours.
+
+Compile closed_proposal.cpp as a separate C++17 translation unit. Add -DPMR_V37 and the include path to the host, then link v37.o. No network access is needed at run time.
+
+    c++ -O3 -std=c++17 -c "$UPMR_GENERAL/closed_proposal.cpp" -o v37.o
+
+The default host draw uses the mixture. To choose a particular kernel compile the host C++ code with e.g. -DPMR_SPIN_MOVE=timed, -DPMR_SPIN_MOVE=confluent or -DPMR_SPIN_MOVE=supported_worm. Missing supports and open endpoints give self-loops. Keep the ordinary updates for connectivity. A different host measure requires the full target ratio and the reverse proposal correction from the engine. The tests below exercise small models. Measure the slow observable separately before choosing a production schedule.
+
+In supplement/chain_mc.cpp, a pair of ungrouped probe spins is selected at fixed surrounding block histories. The engine uses the physical flip rate and β, then draws conditional times. Only the change in the exterior action remains in the Metropolis test. Rejection leaves both cache columns intact. The path storage bound is unchanged. Grouped block histories and stochastic series expansion retain their own updates.
+
+    python3 supplement/v37_ed.py "$UPMR_GENERAL"
+
+This compares the two-probe conditional at fixed exterior fields with ED and exercises full-chain cache assertions.
