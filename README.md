@@ -117,3 +117,19 @@ The reference outputs share the stems of the scripts and have the extension `.tx
 ## License
 
 The code is released under the MIT License (see `LICENSE`).
+
+## Optional v37 proposals
+
+Use the [UPMR general source at 516ad80](https://github.com/itay-hen/upmr-qmc/tree/516ad8072888e6a75753be344e20125e0c0623ae/general) from [UPMR PR 1](https://github.com/itay-hen/upmr-qmc/pull/1). Set UPMR_GENERAL to that directory's absolute path. The standard build stays independent of it.
+
+The engine supplies word proposals including separated pairs, subcycles, re-rooting, reversal, exchange, group refresh, worms and open rotation. It also offers the timed and no-times blocks, exchange clusters, bridges, split/join, Euler tours and composite edits where applicable. These are proposals from an auxiliary law, with a correction to the local target. Keep native updates for connectivity. The small-system tests do not measure speedup.
+
+Compile the host with -DPMR_V37 and add the UPMR include directory. Build the auxiliary object separately without host macros and link it into the final executable.
+
+    c++ -O2 -std=c++17 -c "$UPMR_GENERAL/closed_proposal.cpp" -o v37.o
+
+In supplement/chain_mc.cpp, one pair of ungrouped spin probes is selected per sweep. Reconstruct the joint ordered word at fixed block histories, propose on the two probes, and assign sorted uniform event times. Their factorial density cancels the auxiliary word factorial. The physical ratio retains the action change and (beta0 h) to the change in order. Rejected candidates leave both cache columns unchanged. Existing support limits are retained. Grouped block histories and the separate stochastic series expansion have their own update laws.
+
+    python3 supplement/v37_ed.py "$UPMR_GENERAL"
+
+The test checks a two-probe conditional at fixed exterior fields against ED and exercises the full-chain cache assertions. The ED comparison covers the conditional two-probe subsystem.
